@@ -1,0 +1,6 @@
+{
+  "name": "Malayalam IPTV",
+  "description": "Premium Malayalam Stream Hub with dynamic playlist support, user accounts, and real-time administrator analytics dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
